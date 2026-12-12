@@ -4,7 +4,7 @@ title ConQuest: Power Panel
 cls
 
 echo / ----------------------- \
-echo | ConQuest: {power} Panel |
+echo ^| ConQuest: {power} Panel ^|
 echo \ ----------------------- /
 
 echo (1) Shutdown (2) Sleep
@@ -23,7 +23,7 @@ if "%shutdown%"=="4" shutdown /l
 :SHUTDWN
 cls
 echo / ---------------------- \
-echo |   Shutdown Timer       |
+echo ^|   Shutdown Timer       ^|
 echo \ ---------------------- /
 
 echo      (1) Now
@@ -32,13 +32,13 @@ echo (4) 5 Mins (5) 10 Mins
 echo      (0) Back
 echo.
 echo ----------------------
-set /p time="Choose Time: "
+set /p timea="Choose Time: "
 
-if "%time%"=="1" echo Shutting Down... & shutdown /s /f /t 3
-if "%time%"=="2" echo Shutting Down in {1} Minute... & shutdown /s /f /t 60
-if "%time%"=="3" echo Shutting Down in {2} Minutes... & shutdown /s /f /t 120
-if "%time%"=="4" echo Shutting Down in {5} Minutes... & shutdown /s /f /t 300
-if "%time%"=="5" echo Shutting Down in {10} Minutes... & shutdown /s /f /t 600
+if "%timea%"=="1" echo Shutting Down... & shutdown /s /f /t 3
+if "%timea%"=="2" echo Shutting Down in {1} Minute... & shutdown /s /f /t 60
+if "%timea%"=="3" echo Shutting Down in {2} Minutes... & shutdown /s /f /t 120
+if "%timea%"=="4" echo Shutting Down in {5} Minutes... & shutdown /s /f /t 300
+if "%timea%"=="5" echo Shutting Down in {10} Minutes... & shutdown /s /f /t 600
 if not defined IS_MINIMIZED (
     set "IS_MINIMIZED=1"
     start "" /min "%~dpnx0" %*
@@ -48,7 +48,7 @@ if not defined IS_MINIMIZED (
 :SLEP
 cls
 echo / ---------------------- \
-echo |   Sleeping Timer       |
+echo ^|   Sleeping Timer       ^|
 echo \ ---------------------- /
 
 echo      (1) Now
@@ -57,13 +57,13 @@ echo (4) 5 Mins (5) 10 Mins
 echo      (0) Back
 echo.
 echo ----------------------
-set /p time="Choose Time: "
+set /p timea="Choose Time: "
 
-if "%time%"=="1" echo Sleeping... & shutdown /s /f /t 3
-if "%time%"=="2" echo Sleeping in {1} Minute... & shutdown /h /t 60
-if "%time%"=="3" echo Sleeping in {2} Minutes... & shutdown /h /t 120
-if "%time%"=="4" echo Sleeping in {5} Minutes... & shutdown /h /t 300
-if "%time%"=="5" echo Sleeping in {10} Minutes... & shutdown /h /t 600
+if "%timea%"=="1" echo Sleeping... & shutdown /s /f /t 3
+if "%timea%"=="2" echo Sleeping in {1} Minute... & shutdown /h /t 60
+if "%timea%"=="3" echo Sleeping in {2} Minutes... & shutdown /h /t 120
+if "%timea%"=="4" echo Sleeping in {5} Minutes... & shutdown /h /t 300
+if "%timea%"=="5" echo Sleeping in {10} Minutes... & shutdown /h /t 600
 if not defined IS_MINIMIZED (
     set "IS_MINIMIZED=1"
     start "" /min "%~dpnx0" %*
@@ -73,7 +73,7 @@ if not defined IS_MINIMIZED (
 :RESTRT
 cls
 echo / ---------------------- \
-echo |     Restart Timer      |
+echo ^|     Restart Timer      ^|
 echo \ ---------------------- /
 
 echo      (1) Now
@@ -82,13 +82,13 @@ echo (4) 5 Mins (5) 10 Mins
 echo      (0) Back
 echo.
 echo ----------------------
-set /p time="Choose Time: "
+set /p timea="Choose Time: "
 
-if "%time%"=="1" echo Restarting... & shutdown /r /f /t 3
-if "%time%"=="2" echo Restarting in {1} Minute... & shutdown /r /f /t 60
-if "%time%"=="3" echo Restarting in {2} Minutes... & shutdown /r /f /t 120
-if "%time%"=="4" echo Restarting in {5} Minutes... & shutdown /r /f /t 300
-if "%time%"=="5" echo Restarting in {10} Minutes... & shutdown /r /f /t 600
+if "%timea%"=="1" echo Restarting... & shutdown /r /f /t 3
+if "%timea%"=="2" echo Restarting in {1} Minute... & shutdown /r /f /t 60
+if "%timea%"=="3" echo Restarting in {2} Minutes... & shutdown /r /f /t 120
+if "%timea%"=="4" echo Restarting in {5} Minutes... & shutdown /r /f /t 300
+if "%timea%"=="5" echo Restarting in {10} Minutes... & shutdown /r /f /t 600
 if not defined IS_MINIMIZED (
     set "IS_MINIMIZED=1"
     start "" /min "%~dpnx0" %*
