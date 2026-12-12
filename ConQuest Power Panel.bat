@@ -3,9 +3,9 @@ color 0a
 title ConQuest: Power Panel
 cls
 
-echo -----------------------
-echo ConQuest: {power} Panel
-echo -----------------------
+echo / ----------------------- \
+echo | ConQuest: {power} Panel |
+echo \ ----------------------- /
 
 echo (1) Shutdown (2) Sleep
 echo (3) Restart (4) Log Out
@@ -22,9 +22,9 @@ if "%shutdown%"=="4" shutdown /l
 
 :SHUTDWN
 cls
-echo ----------------------
-echo    Shutdown Timer
-echo ----------------------
+echo / ---------------------- \
+echo |   Shutdown Timer       |
+echo \ ---------------------- /
 
 echo      (1) Now
 echo (2) 1 Min  (3) 2 Mins
@@ -47,9 +47,9 @@ if not defined IS_MINIMIZED (
 
 :SLEP
 cls
-echo ----------------------
-echo    Sleeping Timer
-echo ----------------------
+echo / ---------------------- \
+echo |   Sleeping Timer       |
+echo \ ---------------------- /
 
 echo      (1) Now
 echo (2) 1 Min  (3) 2 Mins
@@ -72,9 +72,9 @@ if not defined IS_MINIMIZED (
 
 :RESTRT
 cls
-echo ----------------------
-echo    Restart Timer
-echo ----------------------
+echo / ---------------------- \
+echo |     Restart Timer      |
+echo \ ---------------------- /
 
 echo      (1) Now
 echo (2) 1 Min  (3) 2 Mins
